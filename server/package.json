@@ -1,0 +1,19 @@
+{
+  "name": "onepiece-mmorpg-server",
+  "version": "1.0.0",
+  "description": "One Piece MMORPG Game Server",
+  "type": "module",
+  "main": "gameServer.js",
+  "scripts": {
+    "start": "node gameServer.js",
+    "dev": "nodemon gameServer.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.6.1",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
